@@ -1,6 +1,6 @@
-## Hi there 👋
+## Hlw This is Shivanshu
 # 💫 About Me:
-Aspiring Developer & Strategic Thinker I’m a CSE student with a passion for building things that work—from responsive web apps using Django and Java to AI-powered tools like my SHAI assistant. I thrive in team settings where I can blend my technical skills with my love for problem-solving and strategy. I don't just write code; I enjoy managing projects and communicating ideas to make sure the whole team succeeds.
+Learner-Builder
 
 
 ## 🌐 Socials:
